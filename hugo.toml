@@ -12,3 +12,12 @@ ignoreFiles = ['(^|/)recover-secrets\.md$'] # Loaded conditionally by the conten
 
 [taxonomies]
   technology = "technology"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [['\[', '\]'], ['$$', '$$']]
+          inline = [['\(', '\)']]
