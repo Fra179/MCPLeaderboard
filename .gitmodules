@@ -1,0 +1,3 @@
+[submodule "themes/MCPLeaderboardTheme"]
+	path = themes/MCPLeaderboardTheme
+	url = https://github.com/Fra179/MCPLeaderboardTheme.git

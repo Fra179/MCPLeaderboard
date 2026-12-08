@@ -1,6 +1,7 @@
 baseURL = 'https://fra179.github.io/MCPLeaderboard/'
 languageCode = 'en-us'
 title = 'MCP 2026' # This is the customizable website name
+theme = 'MCPLeaderboardTheme'
 ignoreFiles = ['(^|/)recover-secrets\.md$'] # Loaded conditionally by the content adapter
 
 [params]
