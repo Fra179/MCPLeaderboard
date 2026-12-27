@@ -5,14 +5,14 @@ draft: false
 technology: "CUDA"
 graded: true
 # Optional deadline (include the UTC offset):
-deadline: "2026-12-31T23:59:00+01:00"
+deadline: "2027-01-10T23:59:00+01:00"
 github_url: "https://github.com/mcp-25/heat-equation-2d/"
 leaderboard_metric: "Median Runtime"
 leaderboard_order: "asc"
 ---
 
 # 2D Heat Equation — CUDA Homework
-__Deadline 31/12/2026 (23:59)__
+__Deadline 10/01/2027 (23:59)__
 
 {{< faqlink >}}
 
